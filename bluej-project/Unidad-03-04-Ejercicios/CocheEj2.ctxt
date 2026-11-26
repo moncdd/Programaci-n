@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=CocheEj2
+comment1.params=
+comment1.target=CocheEj2()
+comment2.params=p_marca\ p_modelo\ p_velocidad
+comment2.target=CocheEj2(java.lang.String,\ java.lang.String,\ int)
+comment3.params=incremento
+comment3.target=void\ acelera(int)
+comment4.params=decremento
+comment4.target=void\ frena(int)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6
