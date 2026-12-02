@@ -2,9 +2,9 @@
 public class _08_Smartphone
 {
     // Atributos
-    public String marca;
-    public String modelo;
-    public double precio;
+    private String marca;
+    private String modelo;
+    private double precio;
     
     // Métodos constructores
     // se declaran con la visibilidad Y
@@ -30,6 +30,39 @@ public class _08_Smartphone
         this.precio = p_precio;
     }
      
+    // Métodos getter/setter
+    // Métodos getter
+    public String getMarca()
+    {
+        return this.marca;
+    }
+    
+    public String getModelo()
+    {
+        return this.modelo;
+    }
+    
+    public double getPrecio()
+    {
+        return this.precio;
+    }
+    
+    // Métodos setter
+    public void setMarca(String p_marca)
+    {
+        this.marca = p_marca;
+    }
+    
+    public void setModelo(String p_modelo)
+    {
+        this.modelo = p_modelo;
+    }
+    
+    public void setPrecio(double p_precio)
+    {
+        this.precio = p_precio;
+    }
+    
     // Métodos
     public String llamada(String numTelefono)
     {
@@ -41,25 +74,5 @@ public class _08_Smartphone
         System.out.println("Dinero enviado.");
     }
     
-    // Creamos el main en esta clase
-    public static void main(String[] args)
-    {
-        // Instanciamos el objeto de esta clase
-        _08_Smartphone miTelefono = new _08_Smartphone();
-        _08_Smartphone miIphoncito = new _08_Smartphone("Iphone","15",849.99);
-               
-        // Mostramos por pantalla...
-        System.out.println("Marca: "+miTelefono.marca);
-        System.out.println("Modelo: "+miTelefono.modelo);
-        System.out.println("Precio: "+miTelefono.precio);
-        System.out.println("Marca I: "+miIphoncito.marca);
-        System.out.println("Modelo I: "+miIphoncito.modelo);
-        System.out.println("Precio I: "+miIphoncito.precio);
-        
-        // Llamamos mediante el método llamada
-        System.out.println(miTelefono.llamada("9100000"));
-        
-        // Llamamos al método bizum
-        miTelefono.bizum("6086589", 25.8);
-    }
+    
 }
