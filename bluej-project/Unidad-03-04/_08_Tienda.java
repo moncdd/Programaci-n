@@ -25,5 +25,8 @@ public class _08_Tienda
         // Bajamos el precio de Iphone
         miIphoncito.setPrecio(29.99);
         System.out.println("Precio actualziado I: "+miIphoncito.getPrecio());
+        
+        // Imprimimos el objeto
+        System.out.println(miIphoncito);
     }
 }

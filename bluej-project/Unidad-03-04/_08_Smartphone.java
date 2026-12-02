@@ -74,5 +74,9 @@ public class _08_Smartphone
         System.out.println("Dinero enviado.");
     }
     
-    
+    @Override
+    public String toString()
+    {
+        return "_08_Smartphone {marca = '"+this.marca+"',modelo = '"+this.modelo+"', precio = "+this.precio+"}";
+    }
 }

@@ -19,6 +19,39 @@ public class CocheEj2 {
         this.velocidad = p_velocidad;
     }
 
+    // Métodos getter
+    public String getMarca()
+    {
+        return this.marca;
+    }
+
+    public String getModelo()
+    {
+        return this.modelo;
+    }
+
+    public int getVelocidad()
+    {
+        return this.velocidad;
+    }
+
+    // Métodos setter
+    public void setMarca(String marca)
+    {
+        this.marca = marca;
+    }
+    
+    public void setModelo(String modelo)
+    {
+        this.modelo = modelo;
+    }
+    
+    public void setVelocidad(int velocidad)
+    {
+        this.velocidad = velocidad;
+    }
+
+    
     // Métodos
     public void acelera(int incremento)
     {
@@ -58,7 +91,4 @@ public class CocheEj2 {
         System.out.println("Coche {marca = "+coche2.marca+",modelo = "+coche2.modelo+",velocidad = "+coche2.velocidad+"}");
 
     }
-
-
 }
-
