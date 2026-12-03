@@ -2,7 +2,7 @@
 public class CocheEj2 {
     //Atributos
     public String marca,modelo;
-    int velocidad;
+    public int velocidad;
     
     //Métodos constructores
     public CocheEj2() 
@@ -55,21 +55,30 @@ public class CocheEj2 {
     // Métodos
     public void acelera(int incremento)
     {
-        if((this.velocidad + incremento)<250)
-            this.velocidad += incremento;
-        else
-            this.velocidad = 250;
+        // Condición, solo podemos usar velocidades positivas
+        if(incremento>0)
+        {
+            // Los coches vienen limitados a máx 250km/h
+            if((this.velocidad + incremento)<250)
+                this.velocidad += incremento;
+            else
+                this.velocidad = 250;
+        }
     }
     
     public void frena(int decremento)
     {
-        if((this.velocidad - decremento)>=0)
-            this.velocidad -= decremento;
-        else
-            this.velocidad = 0;
+        if(decremento>0)
+        {
+            if((this.velocidad - decremento)>=0)
+                this.velocidad -= decremento;
+            else
+                this.velocidad = 0;
+        }
     }
    
     public static void main(String[] args) {
+        
         //Creo dos objetos
         CocheEj2 coche1 = new CocheEj2();
         CocheEj2 coche2 = new CocheEj2("Lamborghini ","Aventador",0);

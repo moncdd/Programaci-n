@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=RebajasEj32
+comment1.params=
+comment1.target=RebajasEj32()
+comment10.params=
+comment10.target=java.lang.String\ toString()
+comment11.params=args
+comment11.target=void\ main(java.lang.String[])
+comment2.params=p_precioOriginal\ p_precioRebajado
+comment2.target=RebajasEj32(double,\ double)
+comment3.params=
+comment3.target=double\ getPrecioOriginal()
+comment4.params=
+comment4.target=double\ getPrecioRebajado()
+comment5.params=
+comment5.target=double\ getDescuento()
+comment6.params=p_precioOriginal
+comment6.target=void\ setPrecioOriginal(double)
+comment7.params=p_precioRebajado
+comment7.target=void\ setPrecioRebajado(double)
+comment8.params=p_descuento
+comment8.target=void\ setDescuento(double)
+comment9.params=p_precioOriginal\ p_precioRebajado
+comment9.target=double\ descubrePorcentaje(double,\ double)
+numComments=12

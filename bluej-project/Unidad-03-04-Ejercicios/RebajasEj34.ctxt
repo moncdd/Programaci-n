@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=RebajasEj34
+comment1.params=p_precioOriginal\ p_precioRebajado
+comment1.target=double\ descubrePorcentaje(double,\ double)
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3

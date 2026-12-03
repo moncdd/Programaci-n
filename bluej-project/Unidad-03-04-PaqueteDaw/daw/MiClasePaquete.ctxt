@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=MiClasePaquete
+comment1.params=
+comment1.target=MiClasePaquete()
+comment2.params=p_stPrueba
+comment2.target=MiClasePaquete(java.lang.String)
+comment3.params=
+comment3.target=java.lang.String\ getStPrueba()
+comment4.params=p_stPrueba
+comment4.target=void\ setStPrueba(java.lang.String)
+numComments=5

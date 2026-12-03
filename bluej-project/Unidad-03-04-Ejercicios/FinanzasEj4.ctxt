@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=FinanzasEj4
+comment1.params=dolares
+comment1.target=double\ dolaresToEuros(double)
+comment2.params=euros
+comment2.target=double\ eurosToDolares(double)
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+numComments=4
