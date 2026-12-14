@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Numero
+comment1.params=
+comment1.target=Numero()
+comment10.params=
+comment10.target=java.lang.String\ toString()
+comment2.params=p_numero
+comment2.target=Numero(int)
+comment3.params=
+comment3.target=int\ getValor()
+comment4.params=
+comment4.target=int\ getDoble()
+comment5.params=
+comment5.target=int\ getTriple()
+comment6.params=numero
+comment6.target=void\ setNumero(int)
+comment7.params=p_num
+comment7.target=void\ aniade(int)
+comment8.params=p_num
+comment8.target=void\ resta(int)
+comment9.params=min\ max
+comment9.target=void\ aleatorio(int,\ int)
+numComments=11

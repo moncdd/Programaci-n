@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Ejercicio05
+comment0.text=\ Realiza\ una\ clase\ MiNumero\ que\ proporcione\ \r\n\ el\ doble,\ el\ triple\ y\ cu\u00E1druple\ de\ un\ n\u00FAmero\ \r\n\ proporcionado\ en\ su\ constructor\ \r\n\ (realiza\ un\ m\u00E9todo\ para\ doble,\ otro\ para\ triple\ y\ otro\ para\ cu\u00E1druple).\ \r\n\ Haz\ una\ clase\ de\ prueba\ para\ probar\ que\ los\ m\u00E9todos\ funcionan\ correctamente.\ \ \r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

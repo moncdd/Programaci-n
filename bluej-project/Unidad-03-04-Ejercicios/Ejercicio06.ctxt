@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Ejercicio06
+comment0.text=\ Realiza\ una\ clase\ Numero\ que\ almacene\ un\ n\u00FAmero\ entero\ y\ tenga\ las\ siguientes\ caracter\u00EDsticas\:\ \r\n\ \ Constructor\ por\ defecto\ que\ inicializa\ a\ 0\ el\ n\u00FAmero\ interno.\ \r\n\ \ Constructor\ que\ inicializa\ el\ n\u00FAmero\ interno\ \r\n\ \ M\u00E9todo\ a\u00F1ade\ que\ permite\ sumarle\ un\ n\u00FAmero\ al\ valor\ interno.\ El\ n\u00FAmero\ a\ sumar\ se\ pasa\ por\ par\u00E1metro.\ \r\n\ \ M\u00E9todo\ resta\ que\ resta\ un\ n\u00FAmero\ al\ valor\ interno.\ \r\n\ \ M\u00E9todo\ getValor.\ Devuelve\ el\ valor\ interno.\ \r\n\ \ M\u00E9todo\ getDoble.\ Devuelve\ el\ doble\ del\ valor\ interno.\ \r\n\ \ M\u00E9todo\ getTriple.\ Devuelve\ el\ triple\ del\ valor\ interno\ \r\n\ \ M\u00E9todo\ setNumero.\ Inicializa\ de\ nuevo\ el\ valor\ interno\ \r\n\ \ Haz\ una\ clase\ de\ prueba\ para\ probar\ la\ clase.\ \r\n\ \ Extra\:\ crea\ un\ m\u00E9todo\ que\ asigne\ un\ valor\ aleatorio\ al\ n\u00FAmero.\ \r\n\ \ Para\ ello,\ busca\ informaci\u00F3n\ de\ c\u00F3mo\ crear\ un\ n\u00FAmero\ aleatorio.\ \ \r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

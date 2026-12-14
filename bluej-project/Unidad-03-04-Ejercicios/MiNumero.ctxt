@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=MiNumero
+comment1.params=miNumero
+comment1.target=MiNumero(int)
+comment2.params=
+comment2.target=int\ getMiNumero()
+comment3.params=miNumero
+comment3.target=void\ setMiNumero(int)
+comment4.params=
+comment4.target=int\ doble()
+comment5.params=
+comment5.target=int\ triple()
+comment6.params=
+comment6.target=int\ cuadruple()
+numComments=7
